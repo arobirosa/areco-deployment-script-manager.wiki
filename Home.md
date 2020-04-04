@@ -1,6 +1,6 @@
 # About the project
 
-[Goals and Motivation](goals_and_motivation)
+[Goals and Motivation](Goals and Motivation)
 
 [Advantages]
 
