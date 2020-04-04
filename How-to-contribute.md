@@ -1,7 +1,7 @@
 # As an User
 * **Use the extension for all your deployment requirements.**
 * **Propose features**: If some feature is missing, just propose it. Please create a ticket explaining the idea and its benefits.
-* **Report bugs**: It is encouraging to see how your own code is every day better, so don't be afraid of reporting bugs (How to report a bug)[How-to-report-a-bug]
+* **Report bugs**: It is encouraging to see how your own code is every day better, so don't be afraid of reporting bugs [How to report a bug](How-to-report-a-bug)
 * If this extension is useful on your project, just drop me a line or start this project Github. It is nice to know the people who are using your code.
 
 # As a Translator
