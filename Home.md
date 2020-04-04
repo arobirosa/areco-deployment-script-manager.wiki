@@ -2,24 +2,31 @@
 
 [Goals and Motivation](Goals-and-Motivation)
 
-[Advantages]
+[Advantages](Advantages)
 
-[Features]
+[Features](Features)
 
-[Limitations]
+[Limitations](Limitations)
 
 # Getting stated
-[Installation]
-[Configuration]
-[How to write deployment scripts]
-[How to run deployment scripts]
+[Installation](Installation)
+
+[Configuration](Configuration)
+
+[How to write deployment scripts](How-to-write-deployment-scripts)
+
+[How to run deployment scripts](How-to-run-deployment-scripts)
 
 # Help
-[FAQ]
-[Troubleshooting]
-[How to report a bug]
+[FAQ](FAQ)
+
+[Troubleshooting](Troubleshooting)
+
+[How to report a bug](How-to-report-a-bug)
 
 # Get involved
-[How to contribute]
-[Roadmap]
-[Definition of Done]
+[How to contribute](How-to-contribute)
+
+[Roadmap](Roadmap)
+
+[Definition of Done](Definition of Done)
