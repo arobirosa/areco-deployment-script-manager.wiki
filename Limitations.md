@@ -15,3 +15,9 @@
 * After a SQL script is run, all the affected models must be refreshed. The models cache the values of their attributes. It is recommended to run the deployment scripts using ant which restarts the server. [#23]
 * Inside an integration test the changes made by an SQL script can't be seen. [#23]
 
+## SAP Cloud Readiness Check M1
+The following issues won't be resolved.
+
+* File arecoDeploymentScriptsManager-items.xml
+  * Line 50: Rule NoUniqueAttributesDefinedForType (affects ScriptExecution):**No unique attributes defined for type.** Won't fix because that type must not have unique attributes.
+
