@@ -22,11 +22,3 @@ The following issues won't be resolved.
   * Line 50: Rule NoUniqueAttributesDefinedForType (affects ScriptExecution):**No unique attributes defined for type.** Won't fix because that type must not have unique attributes
 * Class org.areco.ecommerce.deploymentscripts.ant.DataCreatorAndDeploymentScriptsStarter
   * Line 21-23: **Avoid using Jalo API since it is deprecated, where possible use the Service Layer instead.**: PENDING This class uses Jalo and a workaround to trigger the essential data creation. We must find a cleaner way to do this.
-* Class org.areco.ecommerce.deploymentscripts.core.impl.ImpexInitialConfigurationImporter
-  * Line 20: **Avoid using Jalo API since it is deprecated, where possible use the Service Layer instead.**: PENDING Find a way to avoid the use of de.hybris.jalo.ImpexException
-* Class org.areco.ecommerce.deploymentscripts.impex.ImpexImportService
-  * Line 18: **Avoid using Jalo API since it is deprecated, where possible use the Service Layer instead.**: PENDING Find a way to avoid the use of de.hybris.jalo.ImpexException
-* Class org.areco.ecommerce.deploymentscripts.impex.ImpexImportStep
-  * Line 18: **Avoid using Jalo API since it is deprecated, where possible use the Service Layer instead.**: PENDING Find a way to avoid the use of de.hybris.jalo.ImpexException
-* Class org.areco.ecommerce.deploymentscripts.impex.impl.LocalizedImpexImportService
-    * Line 18-21: **Avoid using Jalo API since it is deprecated, where possible use the Service Layer instead.**: PENDING Find a way to avoid the use of de.hybris.jalo.ImpexException and de.hybris.platform.impex.jalo.Importer
