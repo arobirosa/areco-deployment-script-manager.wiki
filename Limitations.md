@@ -21,4 +21,4 @@ The following issues won't be resolved.
 * File arecoDeploymentScriptsManager-items.xml
   * Line 50: Rule NoUniqueAttributesDefinedForType (affects ScriptExecution):**No unique attributes defined for type.** Won't fix because that type must not have unique attributes
 * Class org.areco.ecommerce.deploymentscripts.ant.DataCreatorAndDeploymentScriptsStarter
-  * Line 21-23: **Avoid using Jalo API since it is deprecated, where possible use the Service Layer instead.**: PENDING This class uses Jalo and a workaround to trigger the essential data creation. We must find a cleaner way to do this.
+  * Line 21-23: **Avoid using Jalo API since it is deprecated, where possible use the Service Layer instead.**: Won't fix because this class uses Jalo as workaround to trigger the essential and project data creation when the junit tenant is initialized or updated. This Hybris' bug is described in detail on my post [SystemSetup Annotation: When are the methods run?](https://ecommercecandles.com/sap_hybris_commerce/development_process/systemsetup_annotation_when_methods_run)
