@@ -1,5 +1,5 @@
 ### Installation
-* Download the latest version of the project if your are using SAP Commerce Cloud (hybris) 6.x or later
+* [Download the latest version of the project](https://github.com/arobirosa/areco-deployment-script-manager/releases) if your are using SAP Commerce Cloud (hybris) 6.x or later
 * Unpack the file.
 * Create a new directory in your project for third-party extensions like hybris/bin/third-party
 * Copy the extension **arecoDeploymentScriptsManager** to that directory. This extension contains the core classes and Hybris items used by the Deployment Manager.
@@ -31,10 +31,10 @@ Now you can write your deployment scripts and they will be run automatically on 
 ### Updates about releases
 If you want to receive a notification when there is a new release, you have two alternatives:
 
-* Subscribe to the release mailing list https://sourceforge.net/p/arecodeploymentscriptsmanager/mailman/ :warning: Decide if we continue using the mailing list.
-* Create an account in GitHub and watch this project for new releases
+* Create an account in GitHub and **watch** this project for new releases
+* Subscribe to the [release mailing list](https://sourceforge.net/p/arecodeploymentscriptsmanager/mailman/arecodeploymentscriptsmanager-releases/)
 
-The blog on SourceForge isn't going to be updated any more.
+The blog on SourceForge is outdated and it won't be used.
 
 ### Junit and other slave tenants
 * Turn on the extension on these tenants using **HAC > Tenants > Junit > View**
