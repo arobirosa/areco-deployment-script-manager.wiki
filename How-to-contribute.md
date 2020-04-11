@@ -15,7 +15,7 @@ Just send me an email explaining why you would like to join the project and I wo
 * SAP JDK 64-Bit 11.0.6
 * Intellij IDEA 2019.1 Ultimate Edition
     * Impex plugin 
-    * QA Plugins
+    * Save Actions plugin [[images/intellij_save_actions_plugin_configuration.png]]
 * Git 2.7.4
         * Git Flow 1.6.1 (AVH Edition)
 * SAP hybris 1905
