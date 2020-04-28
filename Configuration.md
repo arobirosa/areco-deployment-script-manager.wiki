@@ -1,0 +1,15 @@
+All the configuration settings with their default value are stored in project.properties in the extension.
+
+If you want to change any setting, just override it in local.properties.
+
+# Setttings
+
+Setting  | Default | Possible Values | Description |
+---------|---------|-----------------|-------------|
+deploymentscripts.resources.folder|/resources|String|Root folder of the scripts|
+deploymentscripts.update.folder|update-deployment-scripts|String|Name of the folder containing the UPDATE deployment scripts|
+deploymentscripts.init.folder|init-deployment-scripts|String|Name of the folder containing the INIT deployment scripts|
+deploymentscripts.init.junittenant.createessentialdata|true| true or false|Do we start the import of the essential and project data and run the deployment scripts during the initialization of the junit tenant?|
+deploymentscripts.environment.current|No default|DEV, TEST, INT and PRODUCTION|Name of the environment to which the machine belongs|
+deploymentscripts.impex.locale|en_US|Code of a java locale|Locale used to import the impex files|
+deploymentscripts.createdata.type|ESSENTIAL|ESSENTIAL or PROJECT|When are the deployment scripts run: during the create essential data or create project data step? Please remember that the create project data step is optional, while create essential data is always run|
