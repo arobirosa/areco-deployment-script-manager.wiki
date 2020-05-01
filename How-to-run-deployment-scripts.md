@@ -29,7 +29,7 @@ The output of this ant targets is saved to **${HYBRIS_LOG_DIR}/deploymentScripts
 
 # Platform Backoffice
 Just go to **System > Deployment Scripts Manager > Execution of a deployment script** and click on the Play button.
-![Tree Group in the backoffice](images/screenshot_backoffice_group.png)
+![Tree Group in the backoffice](images/screenshot_backoffice_executions.png)
 
 This will runs all the deployment scripts which weren't run in the current system.
 **Warning: If your scripts require changes in the Hybris Type System like new attributes or classes, you MUST run an update running system.**
