@@ -11,7 +11,7 @@ runonlyontenants=junit
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 The script will only run during your integration tests in development and testing environments. This is useful for test data required by the automatic tests.
 
-# productionWithOutIntegration.conf
+# productionWithoutIntegration.conf
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 runonlyonenvironments=PRODUCTION
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
