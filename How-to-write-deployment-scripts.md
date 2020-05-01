@@ -1,5 +1,3 @@
-[TOC]
-
 # Definition
 A deployment script is a group of steps which must be taken to deploy a feature or bug fix **once** on a server. Currently the import of impex scripts and the execution of Sql, Beanshell and Groovy scripts is supported.
 # Examples of Deployments Scripts
