@@ -47,7 +47,10 @@ Yes, you could run them using Platform Backoffice, HMC or ant. Please read this 
 ## When I do an initialization, some deployment scripts don't work. Is there any way to prevent this?
 The main cause of the errors are usually changes in the datamodel. One approach would be to do an initialization once a week and adapt the old deployment scripts to the new datamodel. 
 But the value of the use of the initialization for setting up a development environment decreases with the time. After two or three years it becomes very difficult to initialize a database and to have all the last features working. A better approach is to create a anonymizing process and every three months or less create a new development database from production. If you do this, only the deployment scripts which aren't in production are going to be run in your development database.
+
+If you wrote an **init** script which overwrites Hybris impex files, it will fail because init scripts are run on the core extension. Please create an **update** deployment script with the configuration **runmultipletimes=true**. See below.
+
 ## How you I override changes made by Hybris' impex files in the project or essential data step?
-**If you are on the SAP cloud,** you could create a deployment script with the configuration **runmultipletimes=true**
+**If you are on the SAP cloud,** you could create an **update** deployment script with the configuration **runmultipletimes=true**
 **If you have a system on premises or in other cloud provider,** please use **ant customize** to make your changes permanent. You have to create your own version of Hybris ImpEx file.
 Finally, you could create a java bean which imports an impex files on every project or essential data step but with this solution you will have to check the logs to see if there were errors running your impex. You don't have strict error handling.
