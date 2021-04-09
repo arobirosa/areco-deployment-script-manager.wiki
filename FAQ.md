@@ -30,7 +30,8 @@ Go to Platform Backoffice (or HMC) > System > Deployment Scripts Manager > Deplo
 ### If the deployment scripts has already run successfully in **at least computer, which it is not yours**:
 The extension is going to ignore any changes you do to your deployment script. It uses the directory name as an ID and this ID is never run again. In this case you must create a new deployment script with a different date.
 ## In my project we have another environments which aren't DEV, TEST, INT or PRODUCTION. Is there any way to remove the default ones and create new ones?
-Yes, just use a deployment script with an Impex Script which removes or adds instances of DeploymentEnvironment. In the file arecoDeploymentScriptsManager/resources/initial-configuration.impex you would find an example. Please don't modify the initial configuration because this file is only imported once during the installation of the deployment manager extension.
+Yes, **just use a deployment script with an Impex Script which removes or adds instances of DeploymentEnvironment**. In the file arecoDeploymentScriptsManager/resources/initial-configuration.impex you would find an example. Please don't modify the initial configuration because this file is only imported once during the installation of the deployment manager extension.
+Beacuase the deployment script runner uses lazy loading for the environments you can change your environments however you need.
 
 ## It is possible to run a cronjob using a deployment script?
 Yes, see the example 20141006_RUN_CRONJOB_WITH_BEANSHELL in the arecoDeploymentScriptsExamples extension.
