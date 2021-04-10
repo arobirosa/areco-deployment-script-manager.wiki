@@ -13,9 +13,9 @@ Just send me an email explaining why you would like to join the project and I wo
 
 ## Tools
 * SAP JDK 64-Bit 11.0.5
-* Intellij IDEA 2020.3 Ultimate Edition
-    * Impex plugin 
-    * Save Actions plugin [[images/intellij_save_actions_plugin_configuration.png]]
+* Intellij IDEA 2020.2.4 Ultimate Edition. The Intellij Integration plugin don't work with newer versions
+    * Integration for SAP Commerce 2019.2 plugin
+    * Save Actions 2.2.0 plugin [[images/intellij_save_actions_plugin_configuration.png]]
 * Git 2.25.1
    * Git Flow 1.6.1 (AVH Edition)
 * SAP hybris 2005
