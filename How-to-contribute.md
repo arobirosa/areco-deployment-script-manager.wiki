@@ -12,14 +12,14 @@ It doesn't matter if you already have experience with Hybris. More important is 
 Just send me an email explaining why you would like to join the project and I would set up the permissions.
 
 ## Tools
-* SAP JDK 64-Bit 11.0.6
-* Intellij IDEA 2019.1 Ultimate Edition
+* SAP JDK 64-Bit 11.0.5
+* Intellij IDEA 2020.3 Ultimate Edition
     * Impex plugin 
     * Save Actions plugin [[images/intellij_save_actions_plugin_configuration.png]]
-* Git 2.7.4
-        * Git Flow 1.6.1 (AVH Edition)
-* SAP hybris 1905
-* All running on XUbuntu 16.04.6 LTS or other Unix-like operating system
+* Git 2.25.1
+   * Git Flow 1.6.1 (AVH Edition)
+* SAP hybris 2005
+* All running on XUbuntu 20.04.2 LTS or other Unix-like operating system
 * PMD 6.21.0 (automatically installed by Ant)
 * Checkstyle 8.29 (automatically installed by Ant)
 * SportBugs 3.1.12  (automatically installed by Ant)
@@ -67,7 +67,7 @@ If you don't do this, git flow will complain saying it is configured.
 * Download the hybris SAP platform.
 * Extract the hybris platform and cockpit extensions inside the directory **arecodeploymentscriptsmanager-code**:
 ~~~~~~
-unzip hybris-commerce-suite-19.05.00.10.zip -d ~/no_backup/areco/arecodeploymentscriptsmanager-code
+unzip hybris-commerce-suite-20.05.7.zip -d ~/no_backup/areco/arecodeploymentscriptsmanager-code
 ~~~~~~
 
 *  This will create the following directories:
