@@ -13,3 +13,10 @@ with proprietary code.
 * Scripts may be configured to only run on some servers and tenants
 * Shows in Backoffice the executed deployment scripts with time, extension, id and status
 * The deployment scripts and their files are sorted ignoring the case of the filename. This gives as result the same order of files in Windows and in Unix-like operating systems
+
+## Compatibility table
+The Areco deployment manager was developed and tested with the following SAP Commerce (hybris) versions
+
+- 1.5.2 with SAP Commerce 6.6.0.15
+- 1.5.3 with SAP Commerce 1905.17
+- 1.5.4 with SAP Commerce 2005.07
