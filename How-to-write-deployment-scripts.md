@@ -19,9 +19,6 @@ The release contains the extension **arecoDeploymentScriptsExamples** which show
 * If it doesn't have the directory resources/update-deployment-scripts, you must create it.
 * Create a directory with the current date and the ticket number. This is your new deployment script.
 
-# Files with other extensions
-If the directory with the deployment script contains files **with other extensions** than the ones listed here, **that file will be ignored.**
-
 ## Impex scripts
 * Create a file with the extension **impex**.
 * Edit it and write the Impex code.
@@ -74,6 +71,9 @@ runmultipletimes|true|If the script will run multiple times during each essentia
 If you would like to use another environment names. Please read the [FAQ](FAQ) to learn how to do the change.
 
 Here are some examples of configuration files: [Examples of script Configuration files](Examples-of-script-Configuration-files)
+
+## Files with other extensions than impex, sql, beanshell, groovy and conf
+If the directory with the deployment script contains files with other extensions than the ones listed here, **that file will be ignored.**
 
 # How to write a INIT deployment script
 If you need to run your deployment script during the initialization, just put it in the folder resources/init-deployment-scripts and it will be executed.
