@@ -14,10 +14,13 @@ The release contains the extension **arecoDeploymentScriptsExamples** which show
 * There can be many extensions containing these folders. A good practise is to have the deployment scripts in an extension which is related to them.
 
 # How to write a UPDATE deployment script
-## Choose the right extension
-* Find the extension which is more related which the issue you are working on.
+## Choose the right hybris extension
+* Find the extension which is more related which the issue you are working on. If your project is stores all deployment scripts in a single extension, you must create them in that extension.
 * If it doesn't have the directory resources/update-deployment-scripts, you must create it.
 * Create a directory with the current date and the ticket number. This is your new deployment script.
+
+# Files with other extensions
+If the directory with the deployment script contains files **with other extensions** than the ones listed here, **that file will be ignored.**
 
 ## Impex scripts
 * Create a file with the extension **impex**.
