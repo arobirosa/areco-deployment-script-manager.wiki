@@ -15,8 +15,11 @@ with proprietary code.
 * The deployment scripts and their files are sorted ignoring the case of the filename. This gives as result the same order of files in Windows and in Unix-like operating systems
 
 ## Compatibility table
-The Areco deployment manager was developed and tested with the following SAP Commerce (hybris) versions
+The Areco deployment manager was developed and tested with the following SAP Commerce (hybris) and database versions
 
-- 1.5.2 with SAP Commerce 6.6.0.15
-- 1.5.3 with SAP Commerce 1905.17
-- 1.5.4 with SAP Commerce 2005.07
+| Areco Deployment Manager | SAP Commerce | Oracle DB | MySQL | HyperSQL |
+|---|---|---|---|----|
+| Older versions | Please see release notes | None | Unknown | Unknown |
+| 1.5.2 | 6.6.0.15 | None | 8 | 2.4.1 |
+| 1.5.3 | 1905.17 | None |  8 | 2.4.1|
+| 1.5.4 | 2005.07 | XE 18c 1.0.1 | 8.0.23 | 2.4.1 |
