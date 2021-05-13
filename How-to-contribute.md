@@ -42,7 +42,19 @@ Please run `docker login` to be sure that your docker credentials are still vali
 * You can skip the download of the RPM with Oracle XE 1.8.4 because the docker script already does it
 * You will need to correct the port numbers to `-p 9521:1521 -p 9500:5500`
 * If the docker build script seems to hang, it may be downloading the RPM with 2,3 GB. You can use `iotop` to check the network usage
-* If the docker build script hangs for any other reason, please check [this ticket](https://github.com/oracle/docker-images/issues/1542)
+* If the docker build script hangs for any other reason, please check [this ticket](https://github.com/oracle/docker-images/issues/1542) or the [Oracle's official instructions](https://github.com/oracle/docker-images/blob/main/OracleDatabase/SingleInstance/README.md)
+
+After you started a container, you can use Intellij IDEA to test the connection:
+
+[[images/oracle_xe_test_connection.png]]
+
+### Create MySQL database
+
+TODO
+
+### Create Microsoft database
+
+TODO 
 
 ## Set up of the development environment
 * Create the parent directory with
