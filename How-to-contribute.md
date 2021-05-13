@@ -48,6 +48,12 @@ After you started a container, you can use Intellij IDEA to test the connection:
 
 [[images/oracle_xe_test_connection.png]]
 
+If you get the following error, you have to wait for the database to be ready. It may take up to 10 minutes:
+
+    [2021-05-13 11:24:53] oracle.net.ns.NetException: Listener refused the connection with the following error:
+    [2021-05-13 11:24:53] ORA-12526, TNS:listener: all appropriate instances are in restricted mode
+    [2021-05-13 11:24:53] (CONNECTION_ID=85i00G/+QgWdyvkwcfuqoA==).
+
 ### Create MySQL database
 
 TODO
