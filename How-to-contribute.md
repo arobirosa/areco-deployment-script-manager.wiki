@@ -20,6 +20,8 @@ Just send me an email explaining why you would like to join the project and I wo
    * Git Flow 1.6.1 (AVH Edition)
 * SAP hybris 2005
 * All running on XUbuntu 20.04.2 LTS or other Unix-like operating system
+* Docker 20.10.6
+* Docker-compose 1.16.1
 * PMD 6.21.0 (automatically installed by Ant)
 * Checkstyle 8.29 (automatically installed by Ant)
 * SportBugs 3.1.12  (automatically installed by Ant)
@@ -28,8 +30,19 @@ Just send me an email explaining why you would like to join the project and I wo
 ## Development Environment
 Here you will find how the set up the project to start developing or bugfixing. I assume that you are working on linux.
 
-## Dev Database
-The hsql which comes with Hybris is enough to run and test the deployment script manager. No other database is required.
+## Dev Databases
+SAP commerce comes with HySQL and additional docker containers are used for MySQL, Oracle XE and Microsoft SQL.
+
+The integration tests use docker-compose files to start the database containers.
+
+Please run `docker login` to be sure that your docker credentials are still valid.
+
+### Oracle XE Container
+[Instructions to create a docker image with Oracle XE](https://renanmf.com/running-oracle-xe-docker/)
+* You can skip the download of the RPM with Oracle XE 1.8.4 because the docker script already does it
+* You will need to correct the port numbers to `-p 9521:1521 -p 9500:5500`
+* If the docker build script seems to hang, it may be downloading the RPM with 2,3 GB. You can use `iotop` to check the network usage
+* If the docker build script hangs for any other reason, please check [this ticket](https://github.com/oracle/docker-images/issues/1542)
 
 ## Set up of the development environment
 * Create the parent directory with
