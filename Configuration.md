@@ -13,3 +13,4 @@ deploymentscripts.init. junittenant.createessentialdata|true| true or false|Do w
 deploymentscripts.environment.current|No default|DEV, TEST, INT and PRODUCTION|Name of the environment to which the machine belongs|
 deploymentscripts.impex.locale|en_US|Code of a java locale|Locale used to import the impex files|
 deploymentscripts.createdata.type|ESSENTIAL|ESSENTIAL or PROJECT|When are the deployment scripts run: during the create essential data or create project data step? Please remember that the create project data step is optional, while create essential data is always run|
+|deploymentscripts.stacktrace.maximumlength|0|Any integer|If there is error running a script, save up to this number of bytes of the stacktrace in the database. 0 means no limit and can be safely used with Oracle, MySQL, Microsoft SQL and HyperSQL databases|
