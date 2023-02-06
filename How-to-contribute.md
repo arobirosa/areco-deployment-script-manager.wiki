@@ -12,14 +12,13 @@ It doesn't matter if you already have experience with Hybris. More important is 
 Just send me an email explaining why you would like to join the project and I would set up the permissions.
 
 ## Tools
-* SAP JDK 64-Bit 11.0.5
-* Intellij IDEA 2020.2.4 Ultimate Edition. The Intellij Integration plugin don't work with newer versions
-    * Integration for SAP Commerce 2019.2 plugin
-    * Save Actions 2.2.0 plugin [[images/intellij_save_actions_plugin_configuration.png]]
-* Git 2.25.1
+* SAP JDK 64-Bit 17.0.6
+* Intellij IDEA 2022.1.3 Ultimate Edition. The Intellij Integration plugin don't work with newer versions
+    * SAP Commerce Developers Toolset 2022.1
+* Git 2.34.1
    * Git Flow 1.6.1 (AVH Edition)
-* SAP hybris 2005
-* All running on XUbuntu 20.04.2 LTS or other Unix-like operating system
+* SAP hybris 2205
+* All running on XUbuntu 22.04.1 LTS or other Unix-like operating system
 * Docker 20.10.6
 * Docker-compose 1.16.1
 * PMD 6.21.0 (automatically installed by Ant)
@@ -70,10 +69,10 @@ cd ~/no_backup/areco
 ~~~~~~
 * Create a local git repository using:
 ~~~~~~
-git clone git://git.code.sf.net/p/arecodeploymentscriptsmanager/code arecodeploymentscriptsmanager-code
+git clone git@github.com:arobirosa/areco-deployment-script-manager.git manager2205
 ~~~~~~
-* This creates ~/no_backup/areco/arecodeploymentscriptsmanager-code
-* Open the file arecodeploymentscriptsmanager-code/.git/config and add the **git flow configuration**:
+* This creates ~/no_backup/areco/manager2205
+* Open the file manager2205/.git/config and add the **git flow configuration**:
 ~~~~~~
 [gitflow "branch"]
         master = production
@@ -86,7 +85,7 @@ git clone git://git.code.sf.net/p/arecodeploymentscriptsmanager/code arecodeploy
         versiontag =
         bugfix = bugfix/
 [gitflow "path"]
-        hooks = /home/arobirosa/no_backup/areco/arecodeploymentscriptsmanager-1905/.git/hooks   
+        hooks = /home/arobirosa/no_backup/areco/manager2205/.git/hooks   
 ~~~~~~
 * Change the last line to the folder of your repository
 * Due to a bug in git flow, checkout the branch production locally:
@@ -96,30 +95,30 @@ git checkout production
 If you don't do this, git flow will complain saying it is configured.
 
 * Download the hybris SAP platform.
-* Extract the hybris platform and cockpit extensions inside the directory **arecodeploymentscriptsmanager-code**:
+* Extract the hybris platform and cockpit extensions inside the directory **manager2205**:
 ~~~~~~
-unzip hybris-commerce-suite-20.05.7.zip -d ~/no_backup/areco/arecodeploymentscriptsmanager-code
+unzip CXCOMM220500P_6-80006942.ZIP -d /home/arobirosa/no_backup/areco/manager2205/
 ~~~~~~
 
 *  This will create the following directories:
 ~~~~~~
-<arecodeploymentscriptsmanager-code>/hybris/bin/platform
-<arecodeploymentscriptsmanager-code>/hybris/bin/modules
+<manager2205>/hybris/bin/platform
+<manager2205>/hybris/bin/modules
 ~~~~~~
 
-* Go to the directory <arecodeploymentscriptsmanager-code> and run in a console:
+* Go to the directory <manager2205> and run in a console:
 ~~~~~~
 . ./setantenv.sh
 ant all
 ~~~~~~
 This will create the config folder. For windows you have to run instead the setantenv.bat file. Type the command **setantenv.bat**
 
-* Create your own local.properties file using the file <arecodeploymentscriptsmanager-code>/hybris/config6.x/local.properties.template.
+* Create your own local.properties file using the file <manager2205>/hybris/config6.x/local.properties.template.
 ~~~~~~
 cp hybris/config6.x/local.properties.template hybris/config/local.properties
 ~~~~~~
 
-* Create your own localextensions.xml file using the file <arecodeploymentscriptsmanager-code>/hybris/config6.x/localextensions.xml.template.
+* Create your own localextensions.xml file using the file <manager2205>/hybris/config6.x/localextensions.xml.template.
 ~~~~~~
 cp hybris/config6.x/localextensions.xml.template hybris/config/localextensions.xml
 ~~~~~~
