@@ -128,6 +128,10 @@ This will create the config folder. For windows you have to run instead the seta
 ~~~~~~
 cp hybris/config6.x/local.properties.template hybris/config/local.properties
 ~~~~~~
+* Add the password for the administrator to the hybris/config/local.properties:
+~~~~~~
+initialpassword.admin=nimda
+~~~~~~
 
 * Create your own localextensions.xml file using the file <manager2205>/hybris/config6.x/localextensions.xml.template.
 ~~~~~~
