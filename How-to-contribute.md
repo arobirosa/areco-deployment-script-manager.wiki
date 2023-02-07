@@ -147,5 +147,16 @@ This will compile all the Hybris extensions, the deployment manager, install PMD
 
 * Import the project into Intellij IDEA.
 
+## Configure SAP commerce to use the oracle docker container
+
+Download the [Oracle Thin JDBC driver](https://www.oracle.com/database/technologies/appdev/jdbc-downloads.html) and save it in './hybris/bin/platform/lib/dbdriver'. Then add the following properties to local.properties:
+
+`# Oracle XE
+db.url=jdbc:oracle:thin:@localhost:9521:XE?oracle.net.disableOob=true
+db.driver=oracle.jdbc.driver.OracleDriver
+db.username=SYSTEM
+db.password=changeme
+db.tableprefix=`
+
 ## Versioning
 [Semantic Versioning 2.0.0](http://semver.org/) is used.
