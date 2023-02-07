@@ -60,6 +60,10 @@ If you get the following error, you have to wait for the database to be ready. I
     [2021-05-13 11:24:53] ORA-12526, TNS:listener: all appropriate instances are in restricted mode
     [2021-05-13 11:24:53] (CONNECTION_ID=85i00G/+QgWdyvkwcfuqoA==).
 
+If you get the error "Got minus one from a read call" you need to set the parameter oracle.net.disableOob to true like in:
+
+[[images/oracle_disable_net_oob.png]]
+
 ### Create MySQL database
 
 TODO
