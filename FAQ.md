@@ -36,6 +36,14 @@ Beacuase the deployment script runner uses lazy loading for the environments you
 ## It is possible to run a cronjob using a deployment script?
 Yes, see the example 20141006_RUN_CRONJOB_WITH_BEANSHELL in the arecoDeploymentScriptsExamples extension.
 
+## My deployment scripts depend on sample data. How can I turn off the execution of these scripts if there is no sample data?
+
+**Using sample or project data** once all the impex scripts where migrated to Areco deployment scripts **is not recommended**. [Here you will find the instructions for the migration](https://github.com/arobirosa/areco-deployment-script-manager/wiki/Installation#migration-of-the-hybris-create-project-and-essential-data-scripts)
+
+The creation of sample data or project data has shortcomings which the deployment managers avoids. For example, the creation can be turned off and there isn't any error handling of impex errors (you have to check the console output) which may lead to different environment with different data samples. This makes troubleshooting hard.
+
+If you can't migrated all your current sample and project data scripts to Areco deployment scripts, please wait for the implementation of the feature #16.
+
 # Testing
 ## What it is the best way to test the deployment scripts?
 The same way you do your deployments: If you run them using **ant updatesystem**, you must use ant. On the other hand, if you use **HAC**, you must test the scripts using HAC.
