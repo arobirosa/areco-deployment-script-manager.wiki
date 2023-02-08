@@ -21,7 +21,7 @@ Just send me an email explaining why you would like to join the project and I wo
 * All running on XUbuntu 22.04.1 LTS or other Unix-like operating system
 * Docker 20.10.6
 * Docker-compose 1.16.1
-* PMD 6.21.0 (automatically installed by Ant)
+* PMD 6.54.0 (automatically installed by Ant)
 * Checkstyle 8.29 (automatically installed by Ant)
 * SportBugs 4.7.3  (automatically installed by Ant)
 * Cobertura 2.1.1 (automatically installed by Ant)
