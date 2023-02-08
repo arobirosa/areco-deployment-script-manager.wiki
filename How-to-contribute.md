@@ -23,7 +23,7 @@ Just send me an email explaining why you would like to join the project and I wo
 * Docker-compose 1.16.1
 * PMD 6.21.0 (automatically installed by Ant)
 * Checkstyle 8.29 (automatically installed by Ant)
-* SportBugs 3.1.12  (automatically installed by Ant)
+* SportBugs 4.7.3  (automatically installed by Ant)
 * Cobertura 2.1.1 (automatically installed by Ant)
 
 ## Development Environment
