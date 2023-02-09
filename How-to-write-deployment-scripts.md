@@ -64,11 +64,10 @@ select p_value from {TABLE_PREFIX}taxes where p_code = 'dummySqlScriptTax'
 
 Property|Example Value|Description
 --------|-------------|-----------
-runonlyonenvironments|DEV,TEST|List of names of deployment environments where this deployment script is allowed to run. The names are separated by commas and they are case insensitive. If the deployment script is started in the wrong environment, it is ignored. The execution result would be **Ignored Other Environment**.
+runonlyonenvironments|DEV,TEST|List of names of deployment environments where this deployment script is allowed to run. The names are separated by commas and they are case insensitive. If the deployment script is started in the wrong environment, it is ignored. The execution result would be **Ignored Other Environment**. If you would like to use another environment names. Please read the [FAQ](FAQ) to learn how to do the change.
 runonlyontenants|junit|List of names of tenants where this deployment script is allowed to run. The names are separated by commas and the names are case-sensitive. If the deployment script is run in the wrong tenant, it is ignored. The execution result would be **Ignored Other Tenant**.
 runmultipletimes|true|If the script will run multiple times during each essential or project data creation step. **Normally script run once** and this setting is considered false if absent. Because the initialization is run once, init scripts will always run once.
-
-If you would like to use another environment names. Please read the [FAQ](FAQ) to learn how to do the change.
+hasLongExecution|true|If the scripts takes many seconds, the ant runner will not interrupt the deployment script. This prevents the interruption when the deployment scripts are ran in the SAP cloud and you want to do a large database operation like when a column from a large database table is modified. 
 
 Here are some examples of configuration files: [Examples of script Configuration files](Examples-of-script-Configuration-files)
 
