@@ -50,10 +50,10 @@ The blog on SourceForge is outdated and it won't be used.
 * Correct the errors in the scripts. You may have to change the order of the scripts.
 
 ### Additional steps
-* If your are using the platform backoffice, only members of the deploymentmanagerrole can run the deployment scripts. Out-of-the-box all members of the admin groups have this role. If your organization has deployment managers which aren't administrators, you must assign the deploymentmanagerrole to other user groups.
-* Change your Jenkins configuration to run the scripts after each deployment.
-* Add to each server the properties of the Deployment Manager. 
-* Inform the team that after the installation of the deployment manager, they must start using deployment scripts to change data during the deployments. Manual changes or patching using HMC or the Cockpits to configure the servers **must** be avoided.
+* Out-of-the-box all members of the admin groups can run areco deployment script. If your organization has deployment managers which aren't administrators, you must create a new user group and give them read and write permissions over the hybris type ScriptExecution and read permissions over DeploymentEnvironment and ScriptExecutionResult.
+* Change your Jenkins configuration to run the scripts after each deployment
+* Add to each server the properties of the Deployment Manager
+* Inform the team that after the installation of the deployment manager, they must start using deployment scripts to change data during the deployments. Manual changes or patching using HMC or the Cockpits to configure the servers **must** be avoided
 * Ask your team to read [How to write deployment scripts](How-to-write-deployment-scripts) and [How to run deployment scripts](How-to-run-deployment-scripts)
 * After an update running system of the master tenant, it might be required to turn on the extension in the junit tenant.
 
