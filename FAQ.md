@@ -52,6 +52,12 @@ The same way you do your deployments: If you run them using **ant updatesystem**
 ## Is there any way to run the deployment scripts without updating the system?
 Yes, you could run them using Platform Backoffice, HMC or ant. Please read this page: [How to run deployment scripts](How-to-run-deployment-scripts)
 
+## How can I run the deployment scripts with an user different from admin?
+
+You must create a groovy script which sets the current user to the required one as the first step in your deployment script's directory. After all deployment scripts are ran, the current user is set back automatically.
+
+Deployment scripts are ran as admin if you don't include this groovy script.
+
 # Initialization
 ## When I do an initialization, some deployment scripts don't work. Is there any way to prevent this?
 The main cause of the errors are usually changes in the datamodel. One approach would be to do an initialization once a week and adapt the old deployment scripts to the new datamodel. 
