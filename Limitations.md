@@ -10,6 +10,7 @@
 * The English language is installed. All the impex files used in the tests import the description in English
 * The Areco Deployment Manager Extension must be turned on in the junit tenant. The integration tests run automatically and they don't check if the extension is active
 * If you want to override changes coming from impexes in Hybris extensions run during the essential or project data step, you have these alternatives: [FAQ]
+* If the execution of a deployment script fails, only the execution with the status "will be executed" for the next scripts in the **current extension** are created
 
 # Known Issues
 * After a SQL script is run, all the affected models must be refreshed. The models cache the values of their attributes. It is recommended to run the deployment scripts using ant which restarts the server. [#23]
