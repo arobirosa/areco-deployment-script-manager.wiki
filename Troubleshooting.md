@@ -1,13 +1,11 @@
 # First Steps
-* If you are using Backoffice or HMC to run the deployment scripts, go to **Platform Backoffice (or HMC) > System > Deployment Manager > Script Execution** and check the stacktrace of the last execution.
-* If you are using ant to run the deployment scripts, check the log **${HYBRIS_LOG_DIR}/deploymentScripts.log** for errors.
+* If you are using Backoffice or HMC to run the deployment scripts, go to **Platform Backoffice (or HMC) > System > Deployment Manager > Script Execution** and check the stacktrace of the last execution
+
+* If you are using ant to run the deployment scripts, check the console log for errors
 * Then you could turn on the logging of the extension adding the following line to the file <HYBRIS>/config/local.properties: `log4j2.logger.arecodeploymentscriptsmanager.level = ALL`
-
-In Hybris 5.x: `log4j.logger.org.areco.ecommerce.deploymentscripts=ALL`
-
 * Run **ant clean all**
 * Start the server and do an **Update Running System**
-* In the console you should see what the extension is doing. If you still don't have a clue where the error is, please read below.
+* In the console you should see what the extension is doing. If you still don't have a clue where the error is, please read below
 
 
 # All deployment scripts don't run
