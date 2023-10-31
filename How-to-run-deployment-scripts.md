@@ -6,7 +6,7 @@ The update running system process can be started using the Hybris Administration
 ant updatesystem -Dtenant=master
 ~~~~~~~~~~
 
-If you use the command line, the file **${HYBRIS_LOG_DIR}/deploymentScripts.log** is created with the output of the console. When a deployment script fails, the details of the error are logged and the build fails.
+When a deployment script fails, the details of the error are logged and the build fails.
 If the update running system process takes too long on your system, you can use platform backoffice or HMC to run the scripts. Please read below.
 
 ## Run the deployment scripts only
@@ -16,7 +16,7 @@ If you would like to run all the deployment scripts which weren't run in the cur
 ant clean all runDeploymentScripts
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you already build the project, you don't need //clean all//. The output will be logged to ${HYBRIS_LOG_DIR}/deploymentScripts.log and ant will fail if there was an error in a deployment script.
+If you already build the project, you don't need //clean all//. Ant will fail if there was an error in a deployment script.
 
 **Warning: If your scripts require changes in the Hybris Type System like new attributes or classes, you MUST run an update running system.**
 
@@ -25,7 +25,6 @@ These targets run the INIT deployment scripts.
 
 ## Ant error handling and logging
 If there is an error in a deployment script, the ant targets **updatesystem, initialize, yunitinit and runDeploymentScripts** will fail.
-The output of this ant targets is saved to **${HYBRIS_LOG_DIR}/deploymentScripts.log**.
 
 # Platform Backoffice
 Just go to **System > Deployment Scripts Manager > Execution of a deployment script** and click on the Play button.
