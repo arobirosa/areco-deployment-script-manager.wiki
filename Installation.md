@@ -59,7 +59,7 @@ Now you can write **update deployment scripts** on that extension which will use
 
 Later you can slowly convert the old impexes to deployment scripts.
 
-**Without the migration of your old impexes, any import error will affect your new deployment scripts and if your integration tests heavily depend on test date created by the impexes, the tests will be unstable. If you want reliable deployments and integration tests, you need to migrate the old impexes. **
+**Without the migration of your old impexes, any import error will affect your new deployment scripts and if your integration tests heavily depend on test date created by the impexes, the tests will be unstable. If you want reliable deployments and integration tests, you need to migrate the old impexes.**
 
 ### Additional steps
 * Out-of-the-box all members of the admin groups can run areco deployment script. If your organization has deployment managers which aren't administrators, you must create a new user group and give them read and write permissions over the hybris type ScriptExecution and read permissions over DeploymentEnvironment and ScriptExecutionResult.
