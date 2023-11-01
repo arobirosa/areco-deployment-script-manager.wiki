@@ -49,6 +49,18 @@ The blog on SourceForge is outdated and it won't be used.
 * Run an initialization in a test database.
 * Correct the errors in the scripts. You may have to change the order of the scripts.
 
+#### If you don't want to migrate your old impexes
+
+If you have too many old impexes with errors or you don't get any budget to do the migration, you could do the following to **start using the Areco Deployment Manager as soon as possible**:
+1. Create a new empty hybris extension. **There you will write your deployment scripts. This will be the only place.**
+2. Add as dependency of the new extension your current last extension which is usually the storefront. This way the new deployment scripts can use all the classes and data of the other extensions
+
+Now you can write **update deployment scripts** on that extension which will use all classes and data imported by your old impexes. These update deployment scripts will run after all other extensions. If you write **init deployment scrips**, they will run inside the core extension and cannot depend on the old impexes. This is a limitation of the initialization process inside the junit tenant.
+
+Later you can slowly convert the old impexes to deployment scripts.
+
+**Without the migration of your old impexes, any import error will affect your new deployment scripts and if your integration tests heavily depend on test date created by the impexes, the tests will be unstable. If you want reliable deployments and integration tests, you need to migrate the old impexes. **
+
 ### Additional steps
 * Out-of-the-box all members of the admin groups can run areco deployment script. If your organization has deployment managers which aren't administrators, you must create a new user group and give them read and write permissions over the hybris type ScriptExecution and read permissions over DeploymentEnvironment and ScriptExecutionResult.
 * Change your Jenkins configuration to run the scripts after each deployment
