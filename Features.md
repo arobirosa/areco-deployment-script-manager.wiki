@@ -23,4 +23,4 @@ The Areco deployment manager was developed and tested with the following SAP Com
 | 1.5.2 | 6.6.0.15 | None | 8 | 2.4.1 |
 | 1.5.3 | 1905.17 | None |  8 | 2.4.1|
 | 1.5.4 | 2205.06 | XE 21c | 8.0.23 | 2.4.1 |
-| 1.5.5 | 2205.06 | None | 8.0.23 | 2.4.1 |
+| 1.5.5 | 2205.06 | None | 8.0.35 | 2.4.1 |
